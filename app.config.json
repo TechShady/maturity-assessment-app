@@ -1,10 +1,11 @@
 {
   "$schema": "./.dt-app/app.config.schema.json",
-  "environmentUrl": "https://guu84124.apps.dynatrace.com/",
+  "environmentUrl": "https://lfa60087.apps.dynatrace.com",
   "app": {
     "name": "Maturity Assessment",
-    "version": "1.7.56",
-    "description": "Measure and visualize observability maturity across five levels with Dynatrace",
+    "version": "1.7.62",
+    "description": "Not an official Dynatrace app. github.com/TechShady/maturity-assessment-app",
+    "icon": "./certificate.svg",
     "id": "my.maturity.assessment.app",
     "scopes": [
       { "name": "state:app-states:read", "comment": "read assessment history" },
